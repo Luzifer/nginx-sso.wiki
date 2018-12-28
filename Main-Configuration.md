@@ -1,6 +1,6 @@
 The configuration is mainly done using a YAML configuration file. Some options are configurable through command line flags and can be looked up using `--help` flag.
 
-For an example configuration see the [`config.yaml`](config.yaml) file in this repository. Within the next sections the options are explained in more detail:
+For an example configuration see the [`config.yaml`](../config.yaml) file in this repository. Within the next sections the options are explained in more detail:
 
 ## Main configuration: Login form
 
