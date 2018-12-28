@@ -6,7 +6,7 @@ attributes:
   <mapping of attributes>
 ```
 
-## Google Authenticator
+## Google Authenticator / TOTP (`google`)
 
 The provider name here is `google` while the only supported argument at the moment is `secret`. The secret is what you need to provide to your users for them to add the config to their authenticator. (It MUST be base32 encoded!)
 
@@ -20,7 +20,7 @@ attributes:
 
 `otpauth://totp/Example:myusername?secret=myverysecretsecret` ([Docs](https://github.com/google/google-authenticator/wiki/Key-Uri-Format))
 
-## Yubikey
+## Yubikey (`yubikey`)
 
 This provider needs a configuration to function correctly:
 
