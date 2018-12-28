@@ -2,7 +2,7 @@ The configuration is mainly done using a YAML configuration file. Some options a
 
 For an example configuration see the [`config.yaml`](../blob/master/config.yaml) file in this repository. Within the next sections the options are explained in more detail:
 
-## Main configuration: Login form
+## Login form
 
 The login form can be customized with its wording and the default login method.
 
