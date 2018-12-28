@@ -20,7 +20,7 @@ Most options should explain themselves, the `names` dictionary maps IDs of the a
 
 In case you don't want to show up the "MFA Token" fields even though the providers being used does support them (for example if you are not using MFA and don't want to confuse your users) you can set the `hide_mfa_field` flag to hide them.
 
-## Main configuration: Cookie Settings
+## Cookie Settings
 
 Most of the cookie settings are pre-set to sane defaults but you definitly need to configure some.
 
@@ -37,7 +37,7 @@ Adjust the `domain` to your service. So if all of your services live under `*.lu
 
 If you are accessing your services through HTTPs you want to enable `secure` cookies. Also you should think about customizing the cookie `prefix` and the `expire` time of the cookie.
 
-## Main configuration: HTTP Listener
+## HTTP Listener
 
 This section configures where you can reach the program using HTTP and where you will point your nginx to. The example below shows the defaults and you don't need to change them.
 
@@ -49,7 +49,7 @@ listen:
 
 Pay attention if you are running the docker container you need to change the IP to `0.0.0.0` to expose the port in the container. If you miss this the service will not be available.
 
-## Main configuration: Audit Logging
+## Audit Logging
 
 nginx-sso can be configured to write an audit log which for example can be used to detect brute-force attacks on passwords. By default the audit logging is disabled and gets enabled by providing `targets` in the `audit_log` section of the config.
 
@@ -70,7 +70,7 @@ audit_log:
 - `headers` - optional - List of headers to include into the log entry (for details about the headers see the ACL section below)
 - `trusted_ip_headers` - optional - List of headers to use for reading the real IP the request is coming from (defaults see example above)
 
-## Main configuration: ACL
+## Access Control Lists
 
 The rules of the ACL are the most complex part of the configuration and you should take your time to make this bullet-proof. If you mess up you're probably are getting complaints from your users because the default policy applied is to `deny` all access. So in the end you are configuring a white-list here.
 
