@@ -1,1 +1,8 @@
-Welcome to the nginx-sso wiki!
+`nginx-sso` is intended to be used within the [`ngx_http_auth_request_module`](https://nginx.org/en/docs/http/ngx_http_auth_request_module.html) of nginx to provide a single-sign-on for a domain using one central authentication directory.
+
+Further documentation:
+
+- [Nginx Implementation](Nginx-Implementation) describes how to configure the nginx to use nginx-sso
+- [Main Configuration](Main-Configuration) exaplains the main parts of the configuration
+- [Auth Provider Configuration](Auth-Provider-Configuration) contains a list of all available authentication (login) providers and instructions how to configure them
+- [MFA Provider Configuration](MFA-Provider-Configuration) contains a list of all available multi-factor-auth providers and instructions how to configure them
