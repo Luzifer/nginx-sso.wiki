@@ -7,3 +7,5 @@
 - [MFA Provider Configuration](MFA-Provider-Configuration)
 
 # Examples
+
+- [Nginx Reverse Proxy for homelab services using SSO](Example:-Nginx-Reverse-Proxy-for-homelab-services-using-SSO)
