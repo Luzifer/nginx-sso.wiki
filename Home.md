@@ -9,4 +9,4 @@ Further documentation:
 
 Implementation examples:
 
-- [Nginx Reverse Proxy for homelab services using SSO](Nginx-Reverse-Proxy-for-homelab-services-using-SSO)
+- [Nginx Reverse Proxy for homelab services using SSO](Nginx-Reverse-Proxy-for-homelab-services-using-SSO) (by [@mjbnz](https://github.com/mjbnz): [Gist](https://gist.github.com/mjbnz/b402edf819a69e517b0c59710f291da9))
