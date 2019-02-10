@@ -6,3 +6,7 @@ Further documentation:
 - [Main Configuration](Main-Configuration) exaplains the main parts of the configuration
 - [Auth Provider Configuration](Auth-Provider-Configuration) contains a list of all available authentication (login) providers and instructions how to configure them
 - [MFA Provider Configuration](MFA-Provider-Configuration) contains a list of all available multi-factor-auth providers and instructions how to configure them
+
+Implementation examples:
+
+- [Nginx Reverse Proxy for homelab services using SSO](Example:-Nginx-Reverse-Proxy-for-homelab-services-using-SSO)
