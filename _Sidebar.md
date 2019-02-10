@@ -8,4 +8,4 @@
 
 # Examples
 
-- [Nginx Reverse Proxy for homelab services using SSO](Example:-Nginx-Reverse-Proxy-for-homelab-services-using-SSO)
+- [Nginx Reverse Proxy for homelab services using SSO](https://github.com/Luzifer/nginx-sso/wiki/Example:-Nginx-Reverse-Proxy-for-homelab-services-using-SSO)
