@@ -9,4 +9,4 @@
 # Examples
 
 - [Nginx Reverse Proxy for homelab services using SSO](Nginx-Reverse-Proxy-for-homelab-services-using-SSO)
-- [Using nginx sso with haproxy and SPOE](Using-nginx-sso-with-haproxy-and-SPOE)
+- [Using nginx-sso with haproxy and SPOE](Using-nginx-sso-with-haproxy-and-SPOE)
