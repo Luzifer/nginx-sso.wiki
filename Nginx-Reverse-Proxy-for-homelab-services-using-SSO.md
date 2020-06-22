@@ -77,7 +77,7 @@ acl:
   - rules:
     - field: "x-host"
       regexp: ".*"
-    allow: ["@admins"]
+    allow: ["@_authenticated"]
 
 providers:
   simple:
@@ -87,7 +87,7 @@ providers:
       #      htpasswd -BnC 10 ""
       admin: "$2y$10$3aJxJ6ttJNPeky/bCdg1OOVvGU8pLVj9L.U9kN0F0JWLN.nt3b5WO"
     groups:
-      admins: ["username"]
+      admins: ["admin"]
 ...
 ```
 
