@@ -86,7 +86,6 @@ defaults
         timeout server 1m
 
 frontend fe-http
-        mode http
         bind :80
         acl is_login   hdr(host) -i login.yourdomain.com
         use_backend be-login-nginx-sso if is_login
