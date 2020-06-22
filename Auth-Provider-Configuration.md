@@ -24,7 +24,7 @@ providers:
     redirect_url: "https://login.luzifer.io/login"
 
     # Optional, defaults to no limitations
-    require_domain: "example.com"
+    require_domains: [ "example.com" ]
     # Optional, defaults to "user-id"
     user_id_method: "full-email"
 ```
