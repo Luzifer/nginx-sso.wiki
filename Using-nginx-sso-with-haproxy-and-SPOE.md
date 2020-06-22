@@ -79,6 +79,12 @@ Note that the filter being applied can be placed in the frontend, but you cannot
 
 #### haproxy.conf
 ```
+defaults
+        mode http
+        timeout connect 5s
+        timeout client 5s
+        timeout server 1m
+
 frontend fe-http
         mode http
         bind :80
