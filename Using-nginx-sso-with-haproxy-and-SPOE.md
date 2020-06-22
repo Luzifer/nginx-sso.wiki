@@ -127,3 +127,10 @@ spoe-message check-sso-auth
         args ip=src ff=req.fhdr(x-forwarded-for) host=req.fhdr(host) uri=url cookies=req.fhdr(cookie)
         event on-backend-http-request
 ```
+
+### Further reading
+
+For more information on haproxy and SPOE, see:
+* https://github.com/haproxy/haproxy/blob/master/contrib/spoa_example/README
+* https://github.com/haproxy/haproxy/blob/master/doc/SPOE.txt
+* https://www.haproxy.com/blog/extending-haproxy-with-the-stream-processing-offload-engine/
